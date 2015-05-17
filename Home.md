@@ -1,6 +1,6 @@
 
 ## INTRODUCCIÓN
-El repositorio "ENDE" recoge los trabajos realizados en la asignatura "Entornos de Desarrollo" del Ciclo Superior de Diseño de Aplicaciones Webs.
+El repositorio "MiENDE" recoge los trabajos realizados en la asignatura "Entornos de Desarrollo" del Ciclo Superior de Diseño de Aplicaciones Webs.
 
 En este caso la tarea trata sobre la gestión de un concesionario de coches.
 
